@@ -1,16 +1,18 @@
-# 貢献ガイド
+# Contributing Guide
 
-mabu-works の各リポジトリへの Issue・Pull Request を歓迎します。
+[English](CONTRIBUTING.md) | [日本語](CONTRIBUTING.ja.md)
 
-## Issue
+Issues and pull requests for the mabu-bots repositories are welcome.
 
-- 不具合報告には、再現手順・期待した動作・実際の動作・利用環境（ブラウザと OS）を書いてください。
-- 機能提案には、解決したい課題と想定する使い方を書いてください。
+## Issues
 
-## Pull Request
+- For bug reports, include reproduction steps, expected behavior, actual behavior, and your environment.
+- For feature proposals, describe the problem you want to solve and how you expect to use it.
 
-- 変更は小さく分け、目的が分かるタイトルにしてください。
-- 対象リポジトリの README にある確認・テスト手順を実行し、結果を Pull Request に書いてください。
-- UI を変更した場合は、変更前後のスクリーンショットを添えてください。
-- コード内のコメント見出し・区切りは、絵文字付き1行形式（例: `// 📌 ○○`）にし、コメント本文は基本的に日本語で書いてください。
-- 整形は各リポジトリの設定（Prettier 等）に従ってください。
+## Pull requests
+
+- Keep changes small and give them a title that makes the purpose clear.
+- Run the checks and tests described in the target repository's README, and write the results in the pull request.
+- If you change a bot's responses or appearance, attach before/after screenshots or similar.
+- Code comment headings and separators use a one-line emoji format (e.g. `// 📌 Heading`), and comment text is basically in Japanese.
+- Follow each repository's formatting settings (Prettier, etc.).

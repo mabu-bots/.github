@@ -1,7 +1,10 @@
 # mabu-bots/.github
 
-[mabu-bots](https://github.com/mabu-bots) 組織のプロフィールと、組織共通のコミュニティファイルです。
+[English](README.md) | [日本語](README.ja.md)
 
-- 組織プロフィール: [profile/README.md](profile/README.md)
-- 貢献ガイド: [CONTRIBUTING.md](CONTRIBUTING.md)
-- セキュリティポリシー: [SECURITY.md](SECURITY.md)
+The organization profile and shared community files for the
+[mabu-bots](https://github.com/mabu-bots) organization.
+
+- Organization profile: [profile/README.md](profile/README.md) (Japanese: [profile/README.ja.md](profile/README.ja.md))
+- Contributing guide: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Security policy: [SECURITY.md](SECURITY.md)
