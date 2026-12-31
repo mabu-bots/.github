@@ -1,30 +1,30 @@
 # mabu-bots
 
-[English](README.md) | [日本語](README.ja.md)
+[日本語](README.md) | [English](README.en.md)
 
-An organization for **Discord bots** developed personally by Mabu.
-We build bots for community management, image generation, server automation, and utilities.
+まぶが個人開発する **Discord Bot** の組織です。
+コミュニティ運営、画像生成、サーバーの自動化やツール系 Bot を作っています。
 
-- 👤 Developer: [@i-mabu](https://github.com/i-mabu)
-- 🌐 Web services organization: [@mabu-works](https://github.com/mabu-works)
-- 💬 Community "Mabu Saba": [discord.gg/GKkW4wCAVp](https://discord.gg/GKkW4wCAVp)
+- 👤 開発者: [@i-mabu](https://github.com/i-mabu)
+- 🌐 Web サービスの組織: [@mabu-works](https://github.com/mabu-works)
+- 💬 コミュニティ「まぶ鯖」: [discord.gg/GKkW4wCAVp](https://discord.gg/GKkW4wCAVp)
 
-## Bots
+## Bot 一覧
 
-| Bot                                                                   | Description                                                                                                                |
-| --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| [mabubot](https://github.com/mabu-bots/mabubot)                       | All-in-one bot for the Mabu Saba server (welcome, auto-roles, levels/XP, mini-games, moderation, polls/recruitment/timers) |
-| [suzushiro](https://github.com/mabu-bots/suzushiro)                   | "Suzushiro" for the Minase group (fortune slips, daily content, 9 point-based mini-games)                                  |
-| [invite-tracker-bot](https://github.com/mabu-bots/invite-tracker-bot) | Invite link generation, usage tracking, and join/leave notifications                                                       |
-| [logbot](https://github.com/mabu-bots/logbot)                         | Server log collection (per-type notification destinations, voice-channel time tracking)                                    |
-| [makeitaquote-bot](https://github.com/mabu-bots/makeitaquote-bot)     | Turns messages into quote-style images (Make It a Quote format)                                                            |
-| [fake-tweet-bot](https://github.com/mabu-bots/fake-tweet-bot)         | Creates tweet-style images (Fake Tweet format)                                                                             |
-| [forgebot](https://github.com/mabu-bots/forgebot)                     | Extensible bot "FORGE" for building your own commands and automations                                                      |
-| [reishou-bot](https://github.com/mabu-bots/reishou-bot)               | Self-checks how "sarcastic" your own messages sound                                                                        |
-| [server-guard](https://github.com/mabu-bots/server-guard)             | Health-monitoring script for servers and bots                                                                              |
+| Bot                                                                   | 内容                                                                                            |
+| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [mabubot](https://github.com/mabu-bots/mabubot)                       | まぶ鯖向け総合 Bot（歓迎・自動役職・レベル/XP・ミニゲーム・モデレーション・投票/募集/タイマー） |
+| [suzushiro](https://github.com/mabu-bots/suzushiro)                   | 水無瀬組「すずしろ」（おみくじ・今日のコンテンツ・ポイント制ミニゲーム9種）                     |
+| [invite-tracker-bot](https://github.com/mabu-bots/invite-tracker-bot) | 招待リンクの生成・使用記録・参加/退出通知                                                       |
+| [logbot](https://github.com/mabu-bots/logbot)                         | サーバーのログ収集（種別ごとの通知先設定・VC通話時間計測）                                      |
+| [makeitaquote-bot](https://github.com/mabu-bots/makeitaquote-bot)     | 発言を名言風画像にする Bot（Make It a Quote 形式）                                              |
+| [fake-tweet-bot](https://github.com/mabu-bots/fake-tweet-bot)         | ツイート風画像を作る Bot（Fake Tweet 形式）                                                     |
+| [forgebot](https://github.com/mabu-bots/forgebot)                     | 自分でコマンドと自動化を作れる拡張型 Bot「FORGE」                                               |
+| [reishou-bot](https://github.com/mabu-bots/reishou-bot)               | 自分の発言の「冷笑っぽさ」をセルフチェックする Bot                                              |
+| [server-guard](https://github.com/mabu-bots/server-guard)             | サーバーと Bot の死活監視スクリプト                                                             |
 
-## Technical notes
+## 技術メモ
 
-- Main language: TypeScript (discord.js)
-- The bots include connection monitoring (a READY watchdog) and restart automatically on anomalies
-- Repositories are public, with some exceptions
+- 主な言語: TypeScript（discord.js）
+- 全 Bot に接続監視（READY ウォッチドッグ）を搭載し、異常時は自動で再起動する構成
+- リポジトリは一部を除き公開しています
